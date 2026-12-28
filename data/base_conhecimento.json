@@ -1,0 +1,315 @@
+{
+  "assistente": "Lia",
+  "documentos": [
+    {
+      "categoria": "Estudos",
+      "id": "plano-de-estudos",
+      "palavras_chave": [
+        "plano de estudos",
+        "estudar",
+        "cronograma",
+        "rotina de estudos",
+        "por onde começar",
+        "aprender programação",
+        "estudos",
+        "cronograma de estudos"
+      ],
+      "pergunta_exemplo": "Como monto um plano de estudos para conseguir uma vaga júnior?",
+      "proximo_passo": "Escolha uma vaga-alvo e anote as cinco tecnologias que mais se repetem nos anúncios dela.",
+      "resposta": "Comece definindo a vaga-alvo, por exemplo desenvolvedor full-stack júnior ou analista de dados júnior, porque o plano muda conforme o cargo. Depois liste as tecnologias mais pedidas nas vagas que você encontrou e ordene do fundamento para o avançado. Reserve blocos curtos e regulares de estudo, alternando teoria com prática: para cada tema estudado, construa um exercício ou projeto pequeno. Revise o plano a cada duas semanas, cortando o que não aparece nas vagas e reforçando o que se repete.",
+      "titulo": "Como montar um plano de estudos em TI"
+    },
+    {
+      "categoria": "Currículo",
+      "id": "curriculo-junior",
+      "palavras_chave": [
+        "currículo",
+        "curriculo",
+        "cv",
+        "uma página",
+        "resumo profissional"
+      ],
+      "pergunta_exemplo": "Como deixo meu currículo bom para vaga júnior?",
+      "proximo_passo": "Releia o anúncio da vaga e reordene suas habilidades colocando as pedidas no topo.",
+      "resposta": "Mantenha o currículo em uma página, com título igual ao cargo da vaga e um resumo curto de duas ou três linhas. Liste as tecnologias que você realmente sabe usar, separadas por categoria, e descreva experiências e projetos com verbos de ação e resultados concretos, sem inventar senioridade. Inclua links clicáveis do LinkedIn, do GitHub e do portfólio, confira se o e-mail e o telefone estão corretos e adapte a ordem das habilidades para cada vaga, colocando primeiro o que o anúncio pede.",
+      "titulo": "Currículo de uma página para vaga júnior"
+    },
+    {
+      "categoria": "Carreira",
+      "id": "linkedin",
+      "palavras_chave": [
+        "linkedin",
+        "perfil profissional",
+        "rede profissional",
+        "recrutador"
+      ],
+      "pergunta_exemplo": "O que devo colocar no meu LinkedIn?",
+      "proximo_passo": "Atualize o título do perfil com cargo-alvo e três tecnologias principais.",
+      "resposta": "Use um título com o cargo que você procura e suas principais tecnologias, por exemplo: Desenvolvedor Full-stack Júnior | React, Node.js e Python. No sobre, conte em poucas linhas sua formação, suas experiências e o tipo de vaga que procura, incluindo cidade e disponibilidade para trabalho remoto, híbrido ou presencial. Cadastre as experiências com as mesmas informações do currículo, adicione certificados e projetos com links e ative a opção de que você está buscando oportunidades, se isso fizer sentido para você.",
+      "titulo": "LinkedIn para quem busca vaga em TI"
+    },
+    {
+      "categoria": "Portfólio",
+      "id": "github-portfolio",
+      "palavras_chave": [
+        "github",
+        "portfólio",
+        "portfolio",
+        "repositório",
+        "readme",
+        "projetos"
+      ],
+      "pergunta_exemplo": "Como organizo meu GitHub para impressionar recrutadores?",
+      "proximo_passo": "Escolha seu melhor projeto e revise o README dele seguindo essa estrutura.",
+      "resposta": "Fixe no perfil os projetos mais completos e garanta que cada repositório tenha um README claro: qual problema o projeto resolve, quais tecnologias usa, como executar e o que você aprendeu. Use nomes de repositório legíveis, em minúsculas e sem acento. Nunca versione senhas ou chaves de API: o arquivo .env fica no .gitignore e só o .env.example, sem valores reais, vai para o repositório. Poucos projetos bem documentados valem mais do que muitos repositórios vazios ou sem explicação.",
+      "titulo": "GitHub e portfólio de projetos"
+    },
+    {
+      "categoria": "Portfólio",
+      "id": "projeto-portfolio",
+      "palavras_chave": [
+        "ideia de projeto",
+        "projeto para portfólio",
+        "o que construir",
+        "projeto pessoal"
+      ],
+      "pergunta_exemplo": "Que projeto faço para meu portfólio?",
+      "proximo_passo": "Defina o problema em uma frase e liste as funcionalidades mínimas da primeira versão.",
+      "resposta": "Escolha um problema real e pequeno o bastante para terminar: um painel de dados, um assistente virtual com base de conhecimento, uma API de tarefas ou uma análise de dados pública. O projeto deve usar as tecnologias da vaga-alvo e mostrar o processo completo: organização do código, testes, documentação e, quando fizer sentido, uma demonstração funcionando. Termine e publique antes de começar outro; projeto concluído e explicado conta mais do que vários começados.",
+      "titulo": "Como escolher um projeto de portfólio"
+    },
+    {
+      "categoria": "Entrevista",
+      "id": "entrevista-tecnica",
+      "palavras_chave": [
+        "entrevista técnica",
+        "teste técnico",
+        "live coding",
+        "desafio técnico",
+        "algoritmos"
+      ],
+      "pergunta_exemplo": "Como me preparo para uma entrevista técnica?",
+      "proximo_passo": "Escolha um projeto do portfólio e treine explicá-lo em dois minutos.",
+      "resposta": "Revise os fundamentos da vaga: lógica, estruturas de dados básicas, a linguagem principal e, para vagas de dados, SQL. Treine explicar seu raciocínio em voz alta enquanto resolve exercícios, porque o avaliador observa o processo, não só a resposta. Prepare-se para falar dos seus projetos: por que escolheu cada tecnologia, qual foi a maior dificuldade e o que faria diferente. Se não souber algo, diga com honestidade e mostre como você investigaria a resposta.",
+      "titulo": "Preparação para entrevista técnica"
+    },
+    {
+      "categoria": "Entrevista",
+      "id": "entrevista-comportamental",
+      "palavras_chave": [
+        "entrevista comportamental",
+        "star",
+        "fale sobre você",
+        "pontos fortes",
+        "rh"
+      ],
+      "pergunta_exemplo": "Como respondo às perguntas comportamentais da entrevista?",
+      "proximo_passo": "Escreva suas três histórias no formato STAR antes da próxima entrevista.",
+      "resposta": "Use o método STAR: Situação, Tarefa, Ação e Resultado. Para cada pergunta, conte um caso concreto e curto: qual era o contexto, qual era sua responsabilidade, o que você fez e qual foi o resultado. Prepare três histórias reutilizáveis: um problema difícil que resolveu, um trabalho em equipe e algo novo que aprendeu rápido. Para a pergunta sobre você, resuma formação, experiência e o que procura, em cerca de um minuto.",
+      "titulo": "Entrevista comportamental e método STAR"
+    },
+    {
+      "categoria": "Carreira",
+      "id": "candidaturas",
+      "palavras_chave": [
+        "candidatura",
+        "gupy",
+        "vagas",
+        "aplicar",
+        "processo seletivo",
+        "acompanhar candidaturas"
+      ],
+      "pergunta_exemplo": "Como organizo minhas candidaturas sem me perder?",
+      "proximo_passo": "Crie a lista com as candidaturas atuais e o status de cada uma.",
+      "resposta": "Mantenha uma lista simples com empresa, cargo, data do envio, plataforma e status de cada candidatura. Antes de enviar, confira se a vaga combina com seu perfil, sua cidade ou o formato remoto e sua pretensão salarial, e adapte o currículo ao anúncio. Evite enviar duas vezes para a mesma vaga: verifique o histórico na plataforma antes de repetir. Revise a lista uma vez por semana e registre retornos, entrevistas e aprendizados de cada processo.",
+      "titulo": "Organização das candidaturas"
+    },
+    {
+      "categoria": "Carreira",
+      "id": "vaga-junior",
+      "palavras_chave": [
+        "júnior",
+        "junior",
+        "primeira vaga",
+        "experiência",
+        "requisitos"
+      ],
+      "pergunta_exemplo": "O que as empresas esperam de quem é júnior?",
+      "proximo_passo": "Liste três evidências práticas suas: projetos, certificados ou experiências.",
+      "resposta": "Espera-se que o profissional júnior domine os fundamentos da área, consiga executar tarefas bem definidas com alguma orientação e aprenda rápido com revisão de código e feedback. Comunicação clara, organização e honestidade sobre o que ainda não sabe pesam tanto quanto a parte técnica. Projetos de portfólio, estágio, bootcamps e contribuições documentadas ajudam a comprovar prática mesmo sem experiência formal longa.",
+      "titulo": "O que as empresas esperam de um profissional júnior"
+    },
+    {
+      "categoria": "Dados",
+      "id": "python-dados",
+      "palavras_chave": [
+        "python",
+        "pandas",
+        "análise de dados",
+        "dados com python",
+        "numpy"
+      ],
+      "pergunta_exemplo": "O que preciso saber de Python para trabalhar com dados?",
+      "proximo_passo": "Pegue um conjunto de dados público e responda três perguntas com pandas.",
+      "resposta": "O caminho básico é: sintaxe e estruturas da linguagem, depois pandas para ler, limpar e transformar tabelas, e uma biblioteca de gráficos como matplotlib ou plotly para visualizar resultados. Aprenda a tratar valores ausentes, duplicados e tipos de dados, porque boa parte do trabalho é preparar a base. Feche o ciclo com um projeto completo: pergunta de negócio, limpeza, análise, visualização e conclusão escrita.",
+      "titulo": "Python para análise de dados"
+    },
+    {
+      "categoria": "Dados",
+      "id": "sql",
+      "palavras_chave": [
+        "sql",
+        "banco de dados",
+        "consultas",
+        "join",
+        "select"
+      ],
+      "pergunta_exemplo": "Quais comandos de SQL preciso dominar?",
+      "proximo_passo": "Escreva cinco consultas com JOIN e GROUP BY sobre uma base de exemplo.",
+      "resposta": "Domine SELECT com WHERE, ORDER BY e LIMIT, funções de agregação com GROUP BY e HAVING, e junções entre tabelas com JOIN. Entenda a diferença entre INNER JOIN e LEFT JOIN e saiba usar subconsultas e, depois, CTEs para organizar consultas maiores. Pratique respondendo perguntas de negócio, como total de vendas por mês ou clientes sem pedidos, em vez de apenas decorar sintaxe.",
+      "titulo": "SQL essencial para vagas de dados e desenvolvimento"
+    },
+    {
+      "categoria": "Dados",
+      "id": "power-bi",
+      "palavras_chave": [
+        "power bi",
+        "dashboard",
+        "painel",
+        "visualização",
+        "dax"
+      ],
+      "pergunta_exemplo": "Como estudo Power BI para vagas de analista de dados?",
+      "proximo_passo": "Construa um painel simples de vendas com três indicadores e um filtro de período.",
+      "resposta": "Comece importando e tratando dados no Power Query, depois modele as tabelas com relacionamentos corretos e crie medidas em DAX, como soma, média e variação percentual. Monte painéis com poucos gráficos, títulos claros e filtros que respondam a uma pergunta de negócio. Publique um painel de portfólio com dados públicos e explique no README quais decisões aquele painel ajuda a tomar.",
+      "titulo": "Power BI e visualização de dados"
+    },
+    {
+      "categoria": "Desenvolvimento",
+      "id": "fullstack",
+      "palavras_chave": [
+        "full-stack",
+        "fullstack",
+        "react",
+        "node",
+        "next.js",
+        "api rest",
+        "frontend",
+        "backend"
+      ],
+      "pergunta_exemplo": "O que estudar para ser desenvolvedor full-stack júnior?",
+      "proximo_passo": "Publique um projeto completo com front-end, API e banco de dados.",
+      "resposta": "No front-end, domine HTML, CSS e JavaScript antes do framework; depois React ou Next.js com TypeScript, consumo de APIs e formulários. No back-end, Node.js ou outra linguagem da vaga, rotas REST, autenticação básica, validação de dados e um banco de dados relacional com SQL. Feche com Git, testes básicos e a publicação de um projeto completo, do banco à interface, explicando as escolhas no README.",
+      "titulo": "Trilha full-stack com React, Node.js e APIs REST"
+    },
+    {
+      "categoria": "Desenvolvimento",
+      "id": "git",
+      "palavras_chave": [
+        "git",
+        "commit",
+        "branch",
+        "versionamento",
+        "merge"
+      ],
+      "pergunta_exemplo": "Quais comandos de Git uso no trabalho?",
+      "proximo_passo": "Pratique o fluxo completo em um repositório de estudo: branch, commit e pull request.",
+      "resposta": "O fluxo básico é clonar o repositório, criar uma branch para cada tarefa, fazer commits pequenos com mensagens claras, atualizar a branch com a principal e abrir um pull request para revisão. Comandos essenciais: git status, git add, git commit, git push, git pull, git checkout -b e git merge. Antes de commitar, confira com git status se nenhum arquivo de segredo, como o .env, entrou por engano.",
+      "titulo": "Git e GitHub no dia a dia"
+    },
+    {
+      "categoria": "Estudos",
+      "id": "bootcamp",
+      "palavras_chave": [
+        "bootcamp",
+        "dio",
+        "curso gratuito",
+        "certificado",
+        "trilha"
+      ],
+      "pergunta_exemplo": "Vale a pena fazer bootcamp gratuito?",
+      "proximo_passo": "Escolha um bootcamp alinhado à vaga-alvo e monte o cronograma até o prazo.",
+      "resposta": "Vale quando o tema combina com a vaga-alvo e você conclui a trilha, incluindo os projetos práticos, que viram portfólio. Organize um cronograma realista até o prazo do certificado, não acumule inscrições que você não vai terminar e registre cada certificado no LinkedIn e no currículo. O certificado ajuda, mas o que convence na entrevista é conseguir explicar o projeto que você construiu.",
+      "titulo": "Como aproveitar um bootcamp gratuito"
+    },
+    {
+      "categoria": "Carreira",
+      "id": "ingles",
+      "palavras_chave": [
+        "inglês",
+        "ingles",
+        "english",
+        "idioma"
+      ],
+      "pergunta_exemplo": "Preciso de inglês para trabalhar com TI?",
+      "proximo_passo": "Leia a documentação oficial de uma tecnologia que você usa, em inglês, por quinze minutos.",
+      "resposta": "Para muitas vagas no Brasil, o inglês é diferencial; para vagas remotas internacionais, costuma ser requisito. Comece pela leitura de documentação técnica, que você já usa ao programar, e avance para escuta e conversação com prática regular. Declare seu nível com honestidade no currículo: inglês avançado, intermediário ou básico, conforme você realmente se comunica.",
+      "titulo": "Inglês para profissionais de TI"
+    },
+    {
+      "categoria": "Carreira",
+      "id": "trabalho-remoto",
+      "palavras_chave": [
+        "remoto",
+        "híbrido",
+        "hibrido",
+        "presencial",
+        "home office"
+      ],
+      "pergunta_exemplo": "Devo aceitar vaga remota, híbrida ou presencial?",
+      "proximo_passo": "Defina quais formatos e cidades você aceita e ajuste os filtros das plataformas.",
+      "resposta": "Depende da sua cidade, da sua rotina e do que a vaga oferece. Vagas remotas ampliam o leque para todo o Brasil, mas pedem autonomia e comunicação escrita clara. Vagas híbridas e presenciais fazem sentido quando a empresa fica na sua cidade ou em localidade próxima, e podem acelerar o aprendizado de quem está começando, pelo contato direto com a equipe. Defina seu limite antes de se candidatar e registre isso no perfil das plataformas.",
+      "titulo": "Trabalho remoto, híbrido e presencial"
+    },
+    {
+      "categoria": "Carreira",
+      "id": "pretensao-salarial",
+      "palavras_chave": [
+        "salário",
+        "salario",
+        "pretensão",
+        "negociação",
+        "clt",
+        "pj"
+      ],
+      "pergunta_exemplo": "Como defino minha pretensão salarial?",
+      "proximo_passo": "Anote seu valor mínimo e o valor desejado antes da próxima candidatura.",
+      "resposta": "Pesquise faixas praticadas para o cargo e nível na sua região e defina um valor mínimo a partir do qual a vaga faz sentido para você, considerando regime CLT ou PJ e benefícios. Informe a pretensão quando o formulário pedir, sem inflar nem reduzir demais, e esteja pronto para justificar com sua formação, experiências e projetos. Negocie com base no pacote completo: salário, benefícios, formato de trabalho e plano de crescimento.",
+      "titulo": "Pretensão salarial e negociação"
+    },
+    {
+      "categoria": "IA",
+      "id": "ia-generativa",
+      "palavras_chave": [
+        "inteligência artificial",
+        "ia generativa",
+        "prompt",
+        "prompts",
+        "agentes de ia",
+        "llm"
+      ],
+      "pergunta_exemplo": "Como uso IA generativa nos estudos e no trabalho?",
+      "proximo_passo": "Reescreva um prompt seu incluindo papel, contexto, tarefa e formato de saída.",
+      "resposta": "Use a IA como parceira de estudo e revisão: peça explicações, exemplos e revisão de código, mas confira as respostas em fontes confiáveis, porque modelos de linguagem podem inventar informações. Um bom prompt define papel, contexto, tarefa, formato da resposta e limites, por exemplo responder apenas com base em uma base de conhecimento fornecida. Em projetos, combine busca em documentos com o modelo, para a resposta ter fonte e o assistente admitir quando não sabe.",
+      "titulo": "IA generativa e engenharia de prompts"
+    },
+    {
+      "categoria": "IA",
+      "id": "assistente-virtual",
+      "palavras_chave": [
+        "assistente virtual",
+        "chatbot",
+        "base de conhecimento",
+        "rag",
+        "agente"
+      ],
+      "pergunta_exemplo": "Como funciona este assistente virtual?",
+      "proximo_passo": "Pergunte sobre currículo, entrevista ou plano de estudos para testar a busca.",
+      "resposta": "Este assistente busca na base de conhecimento o documento mais parecido com a sua pergunta e responde a partir dele, citando a fonte e sugerindo um próximo passo. Se nenhum documento tiver relação suficiente com a pergunta, ele admite que não tem informação em vez de inventar uma resposta. Opcionalmente, um modelo de linguagem pode reescrever a resposta usando apenas o documento encontrado, seguindo as instruções dos prompts do projeto.",
+      "titulo": "Como funciona um assistente virtual com base de conhecimento"
+    }
+  ],
+  "observacao": "Base de conhecimento curada para este protótipo. As respostas do assistente devem se limitar a este conteúdo.",
+  "tema": "Carreira em TI para profissionais em início de carreira",
+  "versao": "1.0"
+}
